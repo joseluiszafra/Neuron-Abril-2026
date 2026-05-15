@@ -15,24 +15,27 @@
 <body>
     <header class="header">
         <div class="header__block block--xl">
-            <img src="media/logo-black.svg" class="header__logo">
-            <nav class="header__nav">
+            <picture>
+                <img src="media/logo-black.svg" class="header__logo" alt="" loading="lazy">
+            </picture>
+            <nav class="header__nav no-mobile">
                 <ul class="header__ul">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="about.html">About us</a></li>
-                    <li><a href="news.html">News</a></li>
-                    <li><a href="#prices">Price</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="index.html" title="">Home</a></li>
+                    <li><a href="services.html" title="">Services</a></li>
+                    <li><a href="about.html" title="">About us</a></li>
+                    <li><a href="news.html" title="">News</a></li>
+                    <li><a href="#prices" title="">Price</a></li>
+                    <li><a href="contact.html" title="">Contact</a></li>
                 </ul>
             </nav>
+            <i class="ri-menu-fill header__menu--mobile no-desktop"></i>
         </div>
     </header>
 
     <main>
         <!-- Hero Services-->
         <section class="hero">
-            <div class="hero__background hero__background--services">
+            <div class="hero__background hero__background--services hero__menu">
                 <h1 class="h2">Services</h1>
             </div>
         </section>
@@ -45,37 +48,55 @@
                 <p>Take a look at our most outstanding services, surely some of them will interest you.</p>
                 <ul class="services__card">
                     <li>
-                        <img src="media/Services-1.webp" alt="">
-                        <h4>Web development</h4>
+                        <picture>
+                            <source srcset="media/Services-1.webp" type="image/webp">
+                            <img src="media/JPG/Services-1.jpg" alt="" loading="lazy">
+                        </picture>
+                        <h3 class="h4">Web development</h3>
                         <p>We convert your business into a fully functional and editable website, with what your business requires, fast and easy to use.</p>
                     </li>
                     <li>
-                        <img src="media/Services-2.webp" alt="">
-                        <h4>App development</h4>
+                        <picture>
+                            <source srcset="media/Services-2.webp" type="image/webp">
+                            <img src="media/JPG/Services-2.jpg" alt="" loading="lazy">
+                        </picture>
+                        <h3 class="h4">App development</h3>
                         <p>Your audience will always be on their cell phones. Why complicate things for them? Make it easy for them with a modern app.</p>
                     </li>
                     <li>
-                        <img src="media/Services-3.webp" alt="">
-                        <h4>Neuhost</h4>
+                        <picture>
+                            <source srcset="media/Services-3.webp" type="image/webp">
+                            <img src="media/JPG/Services-3.jpg" alt="" loading="lazy">
+                        </picture>
+                        <h3 class="h4">Neuhost</h3>
                         <p>Access to our own hosting hosted on Google servers with full control of your website.</p>
                     </li>
                     <li>
-                        <img src="media/Services-4.webp" alt="">
-                        <h4>Neuron Studio</h4>
+                        <picture>
+                            <source srcset="media/Services-4.webp" type="image/webp">
+                            <img src="media/JPG/Services-4.jpg" alt="" loading="lazy">
+                        </picture>
+                        <h3 class="h4">Neuron Studio</h3>
                         <p>Your own administration panel managed by Neuron's technical team that will take your business to the next level.</p>
                     </li>
                     <li>
-                        <img src="media/Services-5.webp" alt="">
-                        <h4>WordPress</h4>
+                        <picture>
+                            <source srcset="media/Services-5.webp" type="image/webp">
+                            <img src="media/JPG/Services-5.jpg" alt="" loading="lazy">
+                        </picture>                      
+                        <h3 class="h4">WordPress</h3>
                         <p>We develop your website with WordPress for greater convenience for our customers, easy, intuitive and secure.</p>
                     </li>
                     <li>
-                        <img src="media/Services-6.webp" alt="">
-                        <h4>UX/UI</h4>
+                        <picture>
+                            <source srcset="media/Services-6.webp" type="image/webp">
+                            <img src="media/JPG/Services-6.jpg" alt="" loading="lazy">
+                        </picture>
+                        <h3 class="h4">UX/UI</h3>
                         <p>Our focus is your potential customers, that's why we do user experience studies to improve the feeling.</p>
                     </li>
                 </ul>
-                <a href="#" class="btn btn--dark">See all services</a>
+                <a href="#" class="btn btn--dark" title="">See all services</a>
             </div>
         </section>
         <!-- Services -->
@@ -87,7 +108,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Basic Plan</h2>
                         <span class="h1">99€</span>
-                        <a href="#" class="btn btn--dark">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--dark" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -104,7 +125,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Pro Plan</h2>
                         <span class="h1">129€</span>
-                        <a href="#" class="btn btn--light">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--light" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -121,7 +142,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Xtreme Plan</h2>
                         <span class="h1">199€</span>
-                        <a href="#" class="btn btn--dark">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--dark" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -147,7 +168,7 @@
                 <div class="contact__content">
                     <div>
                         <h2>Contact with us</h2>
-                        <p>You can also check other ways to contact us on the <a href="#">contact page</a>.</p>
+                        <p>You can also check other ways to contact us on the <a href="#" title="">contact page</a>.</p>
                     </div>
                     <form action="#" method="GET" class="contact__form">
                         <div class="contact__form-row">
@@ -175,7 +196,7 @@
                         </div>
                         <label class="contact__form-acceptance">
                             <input type="checkbox" name="acceptance">
-                            <span>I have read and accept the </span><a href="#">privacy policy</a>
+                            <span>I have read and accept the </span><a href="#" title="">privacy policy</a>
                         </label>
                         <button type="submit">Send <i class="ri-arrow-right-up-long-line"></i></button>
                     </form>
@@ -188,18 +209,20 @@
     <footer class="footer">
         <div class="footer__block block--xl">
             <div class="footer__logo">
-                <img src="media/logo-light.svg">
+                <picture>
+                    <img src="media/logo-light.svg" alt="" loading="lazy">
+                </picture>
                 <ul class="footer__social">
-                    <li><a href="#" target="_blank"><i class="ri-instagram-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-meta-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-youtube-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-pinterest-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-instagram-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-meta-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-youtube-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-pinterest-line"></i></a></li>
                 </ul>
             </div>
             <ul class="footer__legal">
-                <li><a href="#">Legal Notice</a></li>
-                <li><a href="#">Privacy Policy</a></li>
-                <li><a href="#">Cookies Policy</a></li>
+                <li><a href="#" title="">Legal Notice</a></li>
+                <li><a href="#" title="">Privacy Policy</a></li>
+                <li><a href="#" title="">Cookies Policy</a></li>
             </ul>
         </div>
     </footer>

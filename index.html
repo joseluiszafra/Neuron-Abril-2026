@@ -15,17 +15,20 @@
 <body>
     <header class="header">
         <div class="header__block block--xl">
-            <img src="media/logo-black.svg" class="header__logo">
-            <nav class="header__nav">
+            <picture>
+                <img src="media/logo-black.svg" class="header__logo" alt="" loading="lazy">
+            </picture>
+            <nav class="header__nav no-mobile">
                 <ul class="header__ul">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="about.html">About us</a></li>
-                    <li><a href="news.html">News</a></li>
-                    <li><a href="#prices">Price</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="index.html" title="">Home</a></li>
+                    <li><a href="services.html" title="">Services</a></li>
+                    <li><a href="about.html" title="">About us</a></li>
+                    <li><a href="news.html" title="">News</a></li>
+                    <li><a href="#prices" title="">Price</a></li>
+                    <li><a href="contact.html" title="">Contact</a></li>
                 </ul>
             </nav>
+            <i class="ri-menu-fill header__menu--mobile no-desktop"></i>
         </div>
     </header>
     
@@ -36,7 +39,7 @@
                 <div class="hero__block block">
                     <h1>We’re on the road.</h1>
                     <p class="h4">Secure and efficient enterprise digitization.</p>
-                    <a href="services.html" class="btn btn--light">Check our services</a>
+                    <a href="services.html" class="btn btn--light" title="">Check our services</a>
                 </div>
             </div>
         </section>
@@ -46,7 +49,10 @@
         <section class="CTA section">
             <div class="CTA__block block">
                 <div class="CTA__img">
-                    <img src="media/Home-img-1.webp">
+                    <picture>
+                        <source srcset="media/Home-img-1.webp" type="image/webp">
+                        <img src="media/JPG/Home-img-1.jpg" alt="" loading="lazy">
+                    </picture>
                 </div>
                 <div class="CTA__container">
                     <div class="CTA__text">
@@ -54,7 +60,7 @@
                         <h3 class="h4">Not enought for sure.</h3>
                     </div>
                     <p>We are a business digitalization company that will help you get what you want: to have an online presence in front of your competition. Specialists in the field of digitization of publishers and magazines.</p>
-                    <a href="about.html" class="btn btn--dark">More about us<i class="ri-arrow-right-up-long-line"></i></a>
+                    <a href="about.html" class="btn btn--dark" title="">More about us<i class="ri-arrow-right-up-long-line"></i></a>
                 </div>
             </div>
         </section>
@@ -107,7 +113,10 @@
                     <a href="#" class="btn btn--dark">Let me in <i class="ri-arrow-right-up-line"></i></a>
                 </div>
                 <div class="CTA__img">
-                    <img src="media/Home-img-2.webp">
+                    <picture>
+                        <source srcset="media/Home-img-2.webp" type="image/webp">
+                        <img src="media/JPG/Home-img-2.jpg" alt="" loading="lazy">
+                    </picture>
                 </div>
             </div>
         </section>
@@ -120,17 +129,23 @@
                 <p>Take a look at our most outstanding services, surely some of them will interest you.</p>
                 <ul class="services__card">
                     <li>
-                        <img src="media/Services-1.webp" alt="">
-                        <h4>Web development</h4>
+                        <picture>
+                            <source srcset="media/Services-1.webp" type="image/webp">
+                            <img src="media/JPG/Services-1.jpg" alt="" loading="lazy">
+                        </picture>
+                        <h3 class="h4">Web development</h3>
                         <p>We convert your business into a fully functional and editable website, with what your business requires, fast and easy to use.</p>
                     </li>
                     <li>
-                        <img src="media/Services-2.webp" alt="">
-                        <h4>App development</h4>
+                        <picture>
+                            <source srcset="media/Services-2.webp" type="image/webp">
+                            <img src="media/JPG/Services-2.jpg" alt="" loading="lazy">
+                        </picture>
+                        <h3 class="h4">App development</h3>
                         <p>Your audience will always be on their cell phones. Why complicate things for them? Make it easy for them with a modern app.</p>
                     </li>
                 </ul>
-                <a href="services.html" class="btn btn--dark">See all services</a>
+                <a href="services.html" class="btn btn--dark" title="">See all services</a>
             </div>
         </section>
         <!-- Services -->
@@ -142,7 +157,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Basic Plan</h2>
                         <span class="h1">99€</span>
-                        <a href="#" class="btn btn--dark">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--dark" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -159,7 +174,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Pro Plan</h2>
                         <span class="h1">129€</span>
-                        <a href="#" class="btn btn--light">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--light" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -176,7 +191,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Xtreme Plan</h2>
                         <span class="h1">199€</span>
-                        <a href="#" class="btn btn--dark">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--dark" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -230,7 +245,7 @@
                         </div>
                         <label class="contact__form-acceptance">
                             <input type="checkbox" name="acceptance">
-                            <span>I have read and accept the </span><a href="#">privacy policy</a>
+                            <span>I have read and accept the </span><a href="#" title="">privacy policy</a>
                         </label>
                         <button type="submit">Send <i class="ri-arrow-right-up-long-line"></i></button>
                     </form>
@@ -244,26 +259,35 @@
             <div class="news__block block">
                 <div class="news__header">
                     <h2>Latest post</h2>
-                    <a href="news.html" class="btn btn--dark">Go read all our posts<i class="ri-arrow-right-up-long-line"></i></a>
+                    <a href="news.html" class="btn btn--dark" title="">Go read all our posts<i class="ri-arrow-right-up-long-line"></i></a>
                 </div>
                 <ul class="news__cards">
                     <li class="news__card">
-                        <img src="media/News-1.webp">
+                        <picture>
+                            <source srcset="media/News-1.webp" type="image/webp">
+                            <img src="media/JPG/News-1.jpg" alt="" loading="lazy">
+                        </picture>
                         <h3 class="h4">The Ultimate Guide to Digital Transformation for Small...</h3>
                         <p>Embracing digital transformation is essential for small businesses seeking growth and resilience...</p>
-                        <a href="#" class="link">Read more</a>
+                        <a href="#" class="link" title="">Read more</a>
                     </li>
                     <li class="news__card">
-                        <img src="media/News-2.webp">
+                        <picture>
+                            <source srcset="media/News-2.webp" type="image/webp">
+                            <img src="media/JPG/News-2.jpg" alt="" loading="lazy">
+                        </picture>
                         <h3 class="h4">Why Cloud Solutions Are the Backbone of Modern Enterprises</h3>
                         <p>Cloud technologies offer flexibility, security, and scalability for all types of organizations. Learn how cloud solutions...</p>
-                        <a href="#" class="link">Read more</a>
+                        <a href="#" class="link" title="">Read more</a>
                     </li>
                     <li class="news__card">
-                        <img src="media/News-3.webp">
+                        <picture>
+                            <source srcset="media/News-3.webp" type="image/webp">
+                            <img src="media/JPG/News-3.jpg" alt="" loading="lazy">
+                        </picture>
                         <h3 class="h4">Automate to Innovate: How Workflow Automation Boosts...</h3>
                         <p>Implementing workflow automation helps eliminate repetitive tasks and human error. Explore key automation tools and..</p>
-                        <a href="#" class="link">Read more</a>
+                        <a href="#" class="link" title="">Read more</a>
                     </li>
                 </ul>
                 <span class="h4">We write for you, with love from neuron.</span>
@@ -274,21 +298,22 @@
     <footer class="footer">
         <div class="footer__block block--xl">
             <div class="footer__logo">
-                <img src="media/logo-light.svg">
+                <picture>
+                    <img src="media/logo-light.svg" alt="" loading="lazy">
+                </picture>
                 <ul class="footer__social">
-                    <li><a href="#" target="_blank"><i class="ri-instagram-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-meta-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-youtube-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-pinterest-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-instagram-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-meta-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-youtube-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-pinterest-line"></i></a></li>
                 </ul>
             </div>
             <ul class="footer__legal">
-                <li><a href="#">Legal Notice</a></li>
-                <li><a href="#">Privacy Policy</a></li>
-                <li><a href="#">Cookies Policy</a></li>
+                <li><a href="#" title="">Legal Notice</a></li>
+                <li><a href="#" title="">Privacy Policy</a></li>
+                <li><a href="#" title="">Cookies Policy</a></li>
             </ul>
         </div>
     </footer>
 </body>
-
 </html>

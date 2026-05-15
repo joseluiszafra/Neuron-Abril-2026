@@ -17,14 +17,13 @@ a{
     text-decoration: none;
     color: inherit;
 }
-/*Reset CSS*/
 
 /*Style*/
 :root {
     /*Colors*/
     --color-black: #1F1F1F;
     --color-light: #f3f3f3;
-    --color-primary: #4391F0;
+    --color-primary: #0F71EB;
     --color-error: #E26868;
 
     /*Fonts*/
@@ -33,7 +32,9 @@ a{
     --text-md: normal normal 500 normal clamp(1.1875em, 5vw, 1.5em)  normal, "Hedvig Letters Serif", serif;
     --text-sm: normal normal 600 normal clamp(1.0625em, 5vw, 1.1875em)  normal, "Instrument Sans", sans-serif;
     --text-xs: normal normal 400 normal clamp(.875em, 5vw, .9375em)  normal, "Instrument Sans", sans-serif;
+}
 
+:root {
     /*Spaces*/
     --space-1: .25rem;
     --space-2: .5rem;
@@ -137,6 +138,18 @@ button[type="submit"] {
     margin: 0 auto;
 }
 
+.no-mobile {
+    @media (width <= 48rem) {
+        display: none;
+    }
+}
+
+.no-desktop {
+    display: none;
+    @media (width <= 48rem) {
+        display: inline-block;
+    }
+}
 
 /*Header*/
 .header {
@@ -154,7 +167,6 @@ button[type="submit"] {
 }
 
 .header__nav {
-
     & ul {
         display: flex;
         gap: var(--space-8);
@@ -183,56 +195,31 @@ button[type="submit"] {
     display: flex;
     flex-flow: column nowrap;
     justify-content: center;
+}
+
+.hero__menu {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 18.75rem;
+    display: flex;
     align-items: center;
-    padding: var(--space-6);
+}
 
-    &.hero__background--services {
-         background: linear-gradient(90deg,rgba(31, 31, 31, .8) 0%, rgba(31, 31, 31, .8) 100%), url("../media/Services-banner.webp");
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: cover;
-        min-height: 18.75rem;
-        display: flex;
-        & h1 {
-            align-items: center;
-        }
-    }
+.hero__background--services {
+    background: linear-gradient(90deg,rgba(31, 31, 31, .8) 0%, rgba(31, 31, 31, .8) 100%), url("../media/Services-banner.webp");
+}
 
-    &.hero__background--about {
-         background: linear-gradient(90deg,rgba(31, 31, 31, .8) 0%, rgba(31, 31, 31, .8) 100%), url("../media/About-banner.webp");
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: cover;
-        min-height: 18.75rem;
-        display: flex;
-        & h1 {
-            align-items: center;
-        }
-    }
+.hero__background--about {
+    background: linear-gradient(90deg,rgba(31, 31, 31, .8) 0%, rgba(31, 31, 31, .8) 100%), url("../media/About-banner.webp");
+}
 
-    &.hero__background--news {
-         background: linear-gradient(90deg,rgba(31, 31, 31, .8) 0%, rgba(31, 31, 31, .8) 100%), url("../media/News-banner.webp");
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: cover;
-        min-height: 18.75rem;
-        display: flex;
-        & h1 {
-            align-items: center;
-        }
-    }
+.hero__background--news {
+    background: linear-gradient(90deg,rgba(31, 31, 31, .8) 0%, rgba(31, 31, 31, .8) 100%), url("../media/News-banner.webp");
+}
 
-    &.hero__background--contact {
-         background: linear-gradient(90deg,rgba(31, 31, 31, .8) 0%, rgba(31, 31, 31, .8) 100%), url("../media/Contact-banner.webp");
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: cover;
-        min-height: 18.75rem;
-        display: flex;
-        & h1 {
-            align-items: center;
-        }
-    }
+.hero__background--contact {
+    background: linear-gradient(90deg,rgba(31, 31, 31, .8) 0%, rgba(31, 31, 31, .8) 100%), url("../media/Contact-banner.webp");
 }
 
 .hero__block {
@@ -255,6 +242,10 @@ button[type="submit"] {
 .CTA__img {
     display: flex;
     flex: 1 1 var(--min-width);
+    
+    @media (width <= 48rem) {
+        order: -1;
+    }
 }
 
 .CTA__container {
@@ -477,7 +468,3 @@ button[type="submit"] {
     gap: var(--space-6);
     padding: var(--space-4) 0;
 }
-
-
-/*Services PAGE*/
-

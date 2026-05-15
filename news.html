@@ -15,24 +15,27 @@
 <body>
     <header class="header">
         <div class="header__block block--xl">
-            <img src="media/logo-black.svg" class="header__logo">
-            <nav class="header__nav">
+            <picture>
+                <img src="media/logo-black.svg" class="header__logo" alt="" loading="lazy">
+            </picture>
+            <nav class="header__nav no-mobile">
                 <ul class="header__ul">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="about.html">About us</a></li>
-                    <li><a href="news.html">News</a></li>
-                    <li><a href="#prices">Price</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="index.html" title="">Home</a></li>
+                    <li><a href="services.html" title="">Services</a></li>
+                    <li><a href="about.html" title="">About us</a></li>
+                    <li><a href="news.html" title="">News</a></li>
+                    <li><a href="#prices" title="">Price</a></li>
+                    <li><a href="contact.html" title="">Contact</a></li>
                 </ul>
             </nav>
+            <i class="ri-menu-fill header__menu--mobile no-desktop"></i>
         </div>
     </header>
 
     <main>
         <!-- Hero News-->
         <section class="hero">
-            <div class="hero__background hero__background--news">
+            <div class="hero__background hero__background--news hero__menu">
                 <h1 class="h2">News</h1>
             </div>
         </section>
@@ -43,58 +46,85 @@
             <div class="news__block block">
                 <ul class="news__cards">
                     <li class="news__card">
-                        <img src="media/News-1.webp">
+                        <picture>
+                            <source srcset="media/News-1.webp"  type="image/webp">
+                            <img src="media/JPG/News-1.jpg" alt="" loading="lazy">
+                        </picture>
                         <h3 class="h4">The Ultimate Guide to Digital Transformation for Small...</h3>
                         <p>Embracing digital transformation is essential for small businesses seeking growth and resilience...</p>
-                        <a href="#" class="link">Read more</a>
+                        <a href="#" class="link" title="">Read more</a>
                     </li>
                     <li class="news__card">
-                        <img src="media/News-2.webp">
+                        <picture>
+                            <source srcset="media/News-2.webp"  type="image/webp">
+                            <img src="media/JPG/News-2.jpg" alt="" loading="lazy">
+                        </picture>
                         <h3 class="h4">Why Cloud Solutions Are the Backbone of Modern Enterprises</h3>
                         <p>Cloud technologies offer flexibility, security, and scalability for all types of organizations. Learn how cloud solutions...</p>
-                        <a href="#" class="link">Read more</a>
+                        <a href="#" class="link" title="">Read more</a>
                     </li>
                     <li class="news__card">
-                        <img src="media/News-3.webp">
+                        <picture>
+                            <source srcset="media/News-3.webp"  type="image/webp">
+                            <img src="media/JPG/News-3.jpg" alt="" loading="lazy">
+                        </picture>
                         <h3 class="h4">Automate to Innovate: How Workflow Automation Boosts...</h3>
                         <p>Implementing workflow automation helps eliminate repetitive tasks and human error. Explore key automation tools and..</p>
-                        <a href="#" class="link">Read more</a>
+                        <a href="#" class="link" title="">Read more</a>
                     </li>
                     <li class="news__card">
-                        <img src="media/News-4.webp">
+                        <picture>
+                            <source srcset="media/News-4.webp"  type="image/webp">
+                            <img src="media/JPG/News-4.jpg" alt="" loading="lazy">
+                        </picture>
                         <h3 class="h4">Data-Driven Decisions: Leveraging Analytics in Your Company</h3>
                         <p>Transform your business with data-driven insights that guide smarter decision-making. See how adopting analytics...</p>
-                        <a href="#" class="link">Read more</a>
+                        <a href="#" class="link" title="">Read more</a>
                     </li>
                     <li class="news__card">
-                        <img src="media/News-5.webp">
+                        <picture>
+                            <source srcset="media/News-5.webp"  type="image/webp">
+                            <img src="media/JPG/News-5.jpg" alt="" loading="lazy">
+                        </picture>
                         <h3 class="h4">Cybersecurity Essentials Every Business Should Know</h3>
                         <p>Protecting your digital assets is critical in a connected world. Uncover the most important cybersecurity practices...</p>
-                        <a href="#" class="link">Read more</a>
+                        <a href="#" class="link" title="">Read more</a>
                     </li>
                     <li class="news__card">
-                        <img src="media/News-6.webp">
+                        <picture>
+                            <source srcset="media/News-6.webp"  type="image/webp">
+                            <img src="media/JPG/News-6.jpg" alt="" loading="lazy">
+                        </picture>
                         <h3 class="h4">Remote Work Revolution: Tools and Tips for Seamless...</h3>
                         <p>Remote work is here to stay, and with the right tools, your team can thrive from anywhere.</p>
-                        <a href="#" class="link">Read more</a>
+                        <a href="#" class="link" title="">Read more</a>
                     </li>
                     <li class="news__card">
-                        <img src="media/News-7.webp">
+                        <picture>
+                            <source srcset="media/News-7.webp"  type="image/webp">
+                            <img src="media/JPG/News-7.jpg" alt="" loading="lazy">
+                        </picture>
                         <h3 class="h4">From Paper to Pixel: Digitizing Your Business Processes</h3>
                         <p>Transitioning from manual to digital processes reduces errors and accelerates workflows. </p>
-                        <a href="#" class="link">Read more</a>
+                        <a href="#" class="link" title="">Read more</a>
                     </li>
                     <li class="news__card">
-                        <img src="media/News-8.webp">
+                        <picture>
+                            <source srcset="media/News-8.webp"  type="image/webp">
+                            <img src="media/JPG/News-8.jpg" alt="" loading="lazy">
+                        </picture>
                         <h3 class="h4">Customer Experience in the Digital Age: Best Practices to Stand Out</h3>
                         <p>Digital tools allow you to personalize and enhance customer interactions. Learn how to deliver outstanding...</p>
-                        <a href="#" class="link">Read more</a>
+                        <a href="#" class="link" title="">Read more</a>
                     </li>
                     <li class="news__card">
-                        <img src="media/News-9.webp">
+                        <picture>
+                            <source srcset="media/News-9.webp"  type="image/webp">
+                            <img src="media/JPG/News-9.jpg" alt="" loading="lazy">
+                        </picture>
                         <h3 class="h4">Overcoming the Challenges of Digital Adoption in Traditional...</h3>
                         <p>Adopting new technologies can be daunting for established industries. Explore practical solutions for managing resistance...</p>
-                        <a href="#" class="link">Read more</a>
+                        <a href="#" class="link" title="">Read more</a>
                     </li>
                 </ul>
             </div>
@@ -108,7 +138,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Basic Plan</h2>
                         <span class="h1">99€</span>
-                        <a href="#" class="btn btn--dark">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--dark" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -125,7 +155,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Pro Plan</h2>
                         <span class="h1">129€</span>
-                        <a href="#" class="btn btn--light">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--light" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -142,7 +172,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Xtreme Plan</h2>
                         <span class="h1">199€</span>
-                        <a href="#" class="btn btn--dark">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--dark" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -163,18 +193,20 @@
     <footer class="footer">
         <div class="footer__block block--xl">
             <div class="footer__logo">
-                <img src="media/logo-light.svg">
+                <picture>
+                    <img src="media/logo-light.svg" alt="" loading="lazy">
+                </picture>
                 <ul class="footer__social">
-                    <li><a href="#" target="_blank"><i class="ri-instagram-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-meta-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-youtube-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-pinterest-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-instagram-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-meta-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-youtube-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-pinterest-line"></i></a></li>
                 </ul>
             </div>
             <ul class="footer__legal">
-                <li><a href="#">Legal Notice</a></li>
-                <li><a href="#">Privacy Policy</a></li>
-                <li><a href="#">Cookies Policy</a></li>
+                <li><a href="#" title="">Legal Notice</a></li>
+                <li><a href="#" title="">Privacy Policy</a></li>
+                <li><a href="#" title="">Cookies Policy</a></li>
             </ul>
         </div>
     </footer>

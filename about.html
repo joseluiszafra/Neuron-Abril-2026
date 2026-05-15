@@ -15,24 +15,27 @@
 <body>
     <header class="header">
         <div class="header__block block--xl">
-            <img src="media/logo-black.svg" class="header__logo">
-            <nav class="header__nav">
+            <picture>
+                <img src="media/logo-black.svg" class="header__logo" alt="" loading="lazy">
+            </picture>
+            <nav class="header__nav no-mobile">
                 <ul class="header__ul">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="about.html">About us</a></li>
-                    <li><a href="news.html">News</a></li>
-                    <li><a href="#prices">Price</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="index.html" title="">Home</a></li>
+                    <li><a href="services.html" title="">Services</a></li>
+                    <li><a href="about.html" title="">About us</a></li>
+                    <li><a href="news.html" title="">News</a></li>
+                    <li><a href="#prices" title="">Price</a></li>
+                    <li><a href="contact.html" title="">Contact</a></li>
                 </ul>
             </nav>
+            <i class="ri-menu-fill header__menu--mobile no-desktop"></i>
         </div>
     </header>
 
     <main>
         <!-- Hero About-->
         <section class="hero">
-            <div class="hero__background hero__background--about">
+            <div class="hero__background hero__background--about hero__menu">
                 <h1 class="h2">About us</h1>
             </div>
         </section>
@@ -42,7 +45,10 @@
         <section class="CTA section">
             <div class="CTA__block block">
                 <div class="CTA__img">
-                    <img src="media/About-img-1.webp">
+                    <picture>
+                        <source srcset="media/About-img-1.webp" type="image/webp">
+                        <img src="media/JPG/About-img-1.jpg" alt="" loading="lazy">
+                    </picture>
                 </div>
                 <div class="CTA__container">
                     <div class="CTA__text">
@@ -50,7 +56,7 @@
                         <h3 class="h4">Since ever.</h3>
                     </div>
                     <p>We have always wanted to help, that is our desire, which makes us a company that does not follow exponential growth or work with the biggest brands. We are only motivated by being able to make the digitization of companies that do not know how the digital world works a reality.</p>
-                    <a href="#" class="btn btn--dark">Talk with us<i class="ri-arrow-right-up-long-line"></i></a>
+                    <a href="#" class="btn btn--dark" title="">Talk with us<i class="ri-arrow-right-up-long-line"></i></a>
                 </div>
             </div>
         </section>
@@ -78,10 +84,13 @@
                         <h3 class="h4">Not just customers.</h3>
                     </div>
                     <p>We work with passion, otherwise we wouldn't work. We like what we do, we like dealing with people, at the end of the day that's what it's all about. We have a young and highly qualified team that is eager to help you, eager to eat the world, and that makes us different.</p>
-                    <a href="#" class="btn btn--dark">Do you want a virtual coffee?<i class="ri-arrow-right-up-long-line"></i></a>
+                    <a href="#" class="btn btn--dark" title="">Do you want a virtual coffee?<i class="ri-arrow-right-up-long-line"></i></a>
                 </div>
                 <div class="CTA__img">
-                    <img src="media/About-img-2.webp">
+                    <picture>
+                        <source srcset="media/About-img-2.webp" type="image/webp">
+                        <img src="media/JPG/About-img-2.jpg" alt="" loading="lazy">
+                    </picture>
                 </div>
             </div>
         </section>
@@ -94,7 +103,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Basic Plan</h2>
                         <span class="h1">99€</span>
-                        <a href="#" class="btn btn--dark">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--dark" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -111,7 +120,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Pro Plan</h2>
                         <span class="h1">129€</span>
-                        <a href="#" class="btn btn--light">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--light" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -128,7 +137,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Xtreme Plan</h2>
                         <span class="h1">199€</span>
-                        <a href="#" class="btn btn--dark">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--dark" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -154,7 +163,7 @@
                 <div class="contact__content">
                     <div>
                         <h2>Contact with us</h2>
-                        <p>You can also check other ways to contact us on the <a href="#">contact page</a>.</p>
+                        <p>You can also check other ways to contact us on the <a href="#" title="">contact page</a>.</p>
                     </div>
                     <form action="#" method="GET" class="contact__form">
                         <div class="contact__form-row">
@@ -182,7 +191,7 @@
                         </div>
                         <label class="contact__form-acceptance">
                             <input type="checkbox" name="acceptance">
-                            <span>I have read and accept the </span><a href="#">privacy policy</a>
+                            <span>I have read and accept the </span><a href="#" title="">privacy policy</a>
                         </label>
                         <button type="submit">Send <i class="ri-arrow-right-up-long-line"></i></button>
                     </form>
@@ -195,18 +204,20 @@
     <footer class="footer">
         <div class="footer__block block--xl">
             <div class="footer__logo">
-                <img src="media/logo-light.svg">
+                <picture>
+                    <img src="media/logo-light.svg" alt="" loading="lazy">
+                </picture>
                 <ul class="footer__social">
-                    <li><a href="#" target="_blank"><i class="ri-instagram-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-meta-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-youtube-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-pinterest-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-instagram-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-meta-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-youtube-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-pinterest-line"></i></a></li>
                 </ul>
             </div>
             <ul class="footer__legal">
-                <li><a href="#">Legal Notice</a></li>
-                <li><a href="#">Privacy Policy</a></li>
-                <li><a href="#">Cookies Policy</a></li>
+                <li><a href="#" title="">Legal Notice</a></li>
+                <li><a href="#" title="">Privacy Policy</a></li>
+                <li><a href="#" title="">Cookies Policy</a></li>
             </ul>
         </div>
     </footer>

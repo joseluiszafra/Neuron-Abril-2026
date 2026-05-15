@@ -15,24 +15,27 @@
 <body>
     <header class="header">
         <div class="header__block block--xl">
-            <img src="media/logo-black.svg" class="header__logo">
-            <nav class="header__nav">
+            <picture>
+                <img src="media/logo-black.svg" class="header__logo" alt="" loading="lazy">
+            </picture>
+            <nav class="header__nav no-mobile">
                 <ul class="header__ul">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="about.html">About us</a></li>
-                    <li><a href="news.html">News</a></li>
-                    <li><a href="#prices">Price</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="index.html" title="">Home</a></li>
+                    <li><a href="services.html" title="">Services</a></li>
+                    <li><a href="about.html" title="">About us</a></li>
+                    <li><a href="news.html" title="">News</a></li>
+                    <li><a href="#prices" title="">Price</a></li>
+                    <li><a href="contact.html" title="">Contact</a></li>
                 </ul>
             </nav>
+            <i class="ri-menu-fill header__menu--mobile no-desktop"></i>
         </div>
     </header>
 
     <main>
         <!-- Hero Contact-->
         <section class="hero">
-            <div class="hero__background hero__background--contact">
+            <div class="hero__background hero__background--contact hero__menu">
                 <h1 class="h2">Contact</h1>
             </div>
         </section>
@@ -46,7 +49,7 @@
                         <i class="ri-phone-line"></i>
                         <h4>Call us.</h4>
                     </div>
-                    <p><a href="tel:+5700846679225">+57 00 846 679 225</a></p>
+                    <p><a href="tel:+5700846679225" title="">+57 00 846 679 225</a></p>
                 </div>
                 <div class="features__card features__card--contact">
                     <div class="features__card--heading">
@@ -60,14 +63,14 @@
                         <i class="ri-mail-line"></i>
                         <h4>Write us.</h4>
                     </div>
-                    <p><a href="mailto:info@neuron.com">info@neuron.com</a></p>
+                    <p><a href="mailto:info@neuron.com" title="">info@neuron.com</a></p>
                 </div>
                 <div class="features__card features__card--contact">
                     <div class="features__card--heading">
                         <i class="ri-message-2-line"></i>
                         <h4>Chat with us.</h4>
                     </div>
-                    <a href="#">Click here to open the chat</a>
+                    <a href="#" title="">Click here to open the chat</a>
                 </div>
             </div>
         </section>
@@ -82,7 +85,7 @@
                 <div class="contact__content">
                     <div>
                         <h2>Contact with us</h2>
-                        <p>You can also check other ways to contact us on the <a href="#">contact page</a>.</p>
+                        <p>You can also check other ways to contact us on the <a href="#" title="">contact page</a>.</p>
                     </div>
                     <form action="#" method="GET" class="contact__form">
                         <div class="contact__form-row">
@@ -110,7 +113,7 @@
                         </div>
                         <label class="contact__form-acceptance">
                             <input type="checkbox" name="acceptance">
-                            <span>I have read and accept the </span><a href="#">privacy policy</a>
+                            <span>I have read and accept the </span><a href="#" title="">privacy policy</a>
                         </label>
                         <button type="submit">Send <i class="ri-arrow-right-up-long-line"></i></button>
                     </form>
@@ -126,7 +129,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Basic Plan</h2>
                         <span class="h1">99€</span>
-                        <a href="#" class="btn btn--dark">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--dark" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -143,7 +146,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Pro Plan</h2>
                         <span class="h1">129€</span>
-                        <a href="#" class="btn btn--light">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--light" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -160,7 +163,7 @@
                     <div class="prices__head">
                         <h2 class="h3">Xtreme Plan</h2>
                         <span class="h1">199€</span>
-                        <a href="#" class="btn btn--dark">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
+                        <a href="#" class="btn btn--dark" title="">Try it for free<i class="ri-arrow-right-up-long-line"></i></a>
                     </div>
                     <ul class="prices__list link">
                         <li><i class="ri-checkbox-circle-line"></i>UX/UI</li>
@@ -181,18 +184,20 @@
     <footer class="footer">
         <div class="footer__block block--xl">
             <div class="footer__logo">
-                <img src="media/logo-light.svg">
+                <picture>
+                    <img src="media/logo-light.svg" alt="" loading="lazy">
+                </picture>
                 <ul class="footer__social">
-                    <li><a href="#" target="_blank"><i class="ri-instagram-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-meta-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-youtube-line"></i></a></li>
-                    <li><a href="#" target="_blank"><i class="ri-pinterest-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-instagram-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-meta-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-youtube-line"></i></a></li>
+                    <li><a href="#" target="_blank" title=""><i class="ri-pinterest-line"></i></a></li>
                 </ul>
             </div>
             <ul class="footer__legal">
-                <li><a href="#">Legal Notice</a></li>
-                <li><a href="#">Privacy Policy</a></li>
-                <li><a href="#">Cookies Policy</a></li>
+                <li><a href="#" title="">Legal Notice</a></li>
+                <li><a href="#" title="">Privacy Policy</a></li>
+                <li><a href="#" title="">Cookies Policy</a></li>
             </ul>
         </div>
     </footer>
